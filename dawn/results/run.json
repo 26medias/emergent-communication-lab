@@ -1,0 +1,10 @@
+{
+  "device": "NVIDIA GeForce RTX 3080",
+  "torch": "2.8.0+cu128",
+  "numpy": "1.26.4",
+  "steps": 600,
+  "width": 32,
+  "lr": 0.025,
+  "seconds": 29.469,
+  "peak_allocated_bytes": 164973056
+}

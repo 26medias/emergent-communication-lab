@@ -1,0 +1,84 @@
+linear receiver entropy 0 q 3
+clear seen 0.792 hidden 0.250 all 0.611 used 18.000 perfect 0 / 8
+blackout seen 0.792 hidden 0.292 all 0.625 used 18.250 perfect 0 / 8
+gaps seen 0.688 hidden 0.250 all 0.542 used 15.250 perfect 0 / 8
+fragments seen 0.778 hidden 0.250 all 0.602 used 16.750 perfect 0 / 8
+mix seen 0.757 hidden 0.236 all 0.583 used 16.375 perfect 0 / 8
+shuffle seen 0.736 hidden 0.264 all 0.579 used 16.250 perfect 0 / 8
+linear receiver entropy 0 q 4
+clear seen 0.750 hidden 0.250 all 0.625 used 42.250 perfect 0 / 8
+blackout seen 0.753 hidden 0.234 all 0.623 used 41.125 perfect 0 / 8
+gaps seen 0.620 hidden 0.250 all 0.527 used 35.250 perfect 0 / 8
+fragments seen 0.703 hidden 0.289 all 0.600 used 39.250 perfect 0 / 8
+mix seen 0.677 hidden 0.273 all 0.576 used 38.125 perfect 0 / 8
+shuffle seen 0.690 hidden 0.195 all 0.566 used 37.625 perfect 0 / 8
+linear receiver entropy 1 q 3
+clear seen 1.000 hidden 0.000 all 0.667 used 19.000 perfect 0 / 8
+blackout seen 1.000 hidden 0.014 all 0.671 used 21.750 perfect 0 / 8
+gaps seen 0.938 hidden 0.333 all 0.736 used 20.875 perfect 1 / 8
+fragments seen 1.000 hidden 0.194 all 0.731 used 21.000 perfect 1 / 8
+mix seen 0.986 hidden 0.125 all 0.699 used 19.875 perfect 0 / 8
+shuffle seen 0.986 hidden 0.139 all 0.704 used 19.875 perfect 0 / 8
+linear receiver entropy 1 q 4
+clear seen 0.995 hidden 0.039 all 0.756 used 51.875 perfect 0 / 8
+blackout seen 0.992 hidden 0.070 all 0.762 used 52.250 perfect 0 / 8
+gaps seen 0.883 hidden 0.469 all 0.779 used 50.500 perfect 0 / 8
+fragments seen 0.974 hidden 0.586 all 0.877 used 57.375 perfect 1 / 8
+mix seen 0.922 hidden 0.602 all 0.842 used 54.500 perfect 0 / 8
+shuffle seen 0.940 hidden 0.469 all 0.822 used 53.875 perfect 0 / 8
+linear sender entropy 0 q 3
+clear seen 0.875 hidden 0.292 all 0.681 used 19.750 perfect 0 / 8
+blackout seen 0.882 hidden 0.250 all 0.671 used 19.750 perfect 0 / 8
+gaps seen 0.694 hidden 0.236 all 0.542 used 15.750 perfect 0 / 8
+fragments seen 0.764 hidden 0.319 all 0.616 used 17.875 perfect 0 / 8
+mix seen 0.722 hidden 0.264 all 0.569 used 16.625 perfect 0 / 8
+shuffle seen 0.722 hidden 0.222 all 0.556 used 16.375 perfect 0 / 8
+linear sender entropy 0 q 4
+clear seen 0.755 hidden 0.195 all 0.615 used 41.500 perfect 0 / 8
+blackout seen 0.771 hidden 0.211 all 0.631 used 42.125 perfect 0 / 8
+gaps seen 0.628 hidden 0.133 all 0.504 used 33.875 perfect 0 / 8
+fragments seen 0.734 hidden 0.242 all 0.611 used 40.500 perfect 0 / 8
+mix seen 0.661 hidden 0.188 all 0.543 used 37.000 perfect 0 / 8
+shuffle seen 0.641 hidden 0.133 all 0.514 used 35.125 perfect 0 / 8
+linear sender entropy 1 q 3
+clear seen 1.000 hidden 0.014 all 0.671 used 20.375 perfect 0 / 8
+blackout seen 1.000 hidden 0.000 all 0.667 used 20.250 perfect 0 / 8
+gaps seen 0.958 hidden 0.181 all 0.699 used 20.875 perfect 0 / 8
+fragments seen 0.979 hidden 0.042 all 0.667 used 20.750 perfect 0 / 8
+mix seen 0.993 hidden 0.139 all 0.708 used 21.125 perfect 0 / 8
+shuffle seen 0.993 hidden 0.167 all 0.718 used 21.750 perfect 0 / 8
+linear sender entropy 1 q 4
+clear seen 1.000 hidden 0.016 all 0.754 used 51.500 perfect 0 / 8
+blackout seen 0.984 hidden 0.039 all 0.748 used 53.000 perfect 0 / 8
+gaps seen 0.888 hidden 0.312 all 0.744 used 50.375 perfect 0 / 8
+fragments seen 0.974 hidden 0.047 all 0.742 used 52.125 perfect 0 / 8
+mix seen 0.966 hidden 0.195 all 0.773 used 52.375 perfect 0 / 8
+shuffle seen 0.943 hidden 0.211 all 0.760 used 51.625 perfect 0 / 8
+linear both entropy 0 q 3
+clear seen 0.799 hidden 0.264 all 0.620 used 18.000 perfect 0 / 8
+blackout seen 0.785 hidden 0.306 all 0.625 used 18.000 perfect 0 / 8
+gaps seen 0.646 hidden 0.319 all 0.537 used 15.375 perfect 0 / 8
+fragments seen 0.778 hidden 0.306 all 0.620 used 17.500 perfect 0 / 8
+mix seen 0.708 hidden 0.278 all 0.565 used 15.625 perfect 0 / 8
+shuffle seen 0.708 hidden 0.347 all 0.588 used 16.500 perfect 0 / 8
+linear both entropy 0 q 4
+clear seen 0.753 hidden 0.234 all 0.623 used 41.625 perfect 0 / 8
+blackout seen 0.742 hidden 0.250 all 0.619 used 42.000 perfect 0 / 8
+gaps seen 0.651 hidden 0.344 all 0.574 used 37.500 perfect 0 / 8
+fragments seen 0.701 hidden 0.305 all 0.602 used 39.625 perfect 0 / 8
+mix seen 0.651 hidden 0.320 all 0.568 used 37.250 perfect 0 / 8
+shuffle seen 0.680 hidden 0.375 all 0.604 used 39.125 perfect 0 / 8
+linear both entropy 1 q 3
+clear seen 1.000 hidden 0.042 all 0.681 used 19.750 perfect 0 / 8
+blackout seen 1.000 hidden 0.069 all 0.690 used 21.125 perfect 0 / 8
+gaps seen 0.965 hidden 0.542 all 0.824 used 22.625 perfect 3 / 8
+fragments seen 0.993 hidden 0.361 all 0.782 used 21.750 perfect 1 / 8
+mix seen 0.986 hidden 0.375 all 0.782 used 22.125 perfect 2 / 8
+shuffle seen 0.979 hidden 0.542 all 0.833 used 22.875 perfect 2 / 8
+linear both entropy 1 q 4
+clear seen 0.982 hidden 0.023 all 0.742 used 51.625 perfect 0 / 8
+blackout seen 0.979 hidden 0.133 all 0.768 used 52.750 perfect 0 / 8
+gaps seen 0.883 hidden 0.297 all 0.736 used 48.875 perfect 0 / 8
+fragments seen 0.938 hidden 0.445 all 0.814 used 53.250 perfect 0 / 8
+mix seen 0.917 hidden 0.297 all 0.762 used 50.125 perfect 0 / 8
+shuffle seen 0.914 hidden 0.312 all 0.764 used 50.250 perfect 0 / 8

@@ -1,0 +1,23 @@
+nav{align-items:center}
+.switch,.source a{color:#ffe3b8;font-weight:600;text-underline-offset:4px}
+.switch{font-size:14px;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #ffe0ad55;border-radius:30px;text-decoration:none;background:#041d363b;white-space:nowrap}
+.switch:hover,.switch:focus-visible{background:#0a2c46a6}
+a:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.source{margin:18px 0}
+@media(min-width:871px) and (max-width:1040px){
+  nav{gap:6px}
+  #progress i{width:10px}
+}
+@media(max-width:560px){
+  nav button:first-child{width:42px;gap:0;padding:0;font-size:0}
+  .switch{padding:0 10px;font-size:13px}
+  nav{gap:4px}
+  .brand{font-size:20px}
+}
+@media(max-width:370px){
+  .brand{font-size:18px;gap:3px}
+  .brand svg{width:25px}
+  nav button{min-width:36px}
+  nav button:first-child{width:36px}
+  .switch{font-size:12px;padding:0 7px}
+}

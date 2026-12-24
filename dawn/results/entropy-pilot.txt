@@ -1,0 +1,84 @@
+q 3 entropy 0.5 balance 0
+clear seen 0.986 hidden 0.083 all 0.685 used 22.000 perfect 0 / 8
+blackout seen 1.000 hidden 0.056 all 0.685 used 20.875 perfect 0 / 8
+gaps seen 0.938 hidden 0.208 all 0.694 used 20.375 perfect 0 / 8
+fragments seen 0.986 hidden 0.069 all 0.681 used 19.875 perfect 0 / 8
+mix seen 0.986 hidden 0.222 all 0.731 used 20.625 perfect 0 / 8
+shuffle seen 0.986 hidden 0.250 all 0.741 used 21.625 perfect 0 / 8
+q 4 entropy 0.5 balance 0
+clear seen 0.927 hidden 0.125 all 0.727 used 50.250 perfect 0 / 8
+blackout seen 0.966 hidden 0.070 all 0.742 used 51.500 perfect 0 / 8
+gaps seen 0.888 hidden 0.320 all 0.746 used 49.500 perfect 0 / 8
+fragments seen 0.958 hidden 0.117 all 0.748 used 51.500 perfect 0 / 8
+mix seen 0.951 hidden 0.297 all 0.787 used 53.125 perfect 0 / 8
+shuffle seen 0.953 hidden 0.297 all 0.789 used 53.000 perfect 0 / 8
+q 3 entropy 1 balance 0
+clear seen 1.000 hidden 0.000 all 0.667 used 21.000 perfect 0 / 8
+blackout seen 1.000 hidden 0.000 all 0.667 used 21.000 perfect 0 / 8
+gaps seen 0.931 hidden 0.167 all 0.676 used 20.375 perfect 0 / 8
+fragments seen 1.000 hidden 0.000 all 0.667 used 20.750 perfect 0 / 8
+mix seen 0.993 hidden 0.125 all 0.704 used 21.500 perfect 0 / 8
+shuffle seen 0.986 hidden 0.111 all 0.694 used 21.000 perfect 0 / 8
+q 4 entropy 1 balance 0
+clear seen 0.990 hidden 0.000 all 0.742 used 51.625 perfect 0 / 8
+blackout seen 0.990 hidden 0.000 all 0.742 used 52.750 perfect 0 / 8
+gaps seen 0.930 hidden 0.375 all 0.791 used 53.625 perfect 1 / 8
+fragments seen 0.979 hidden 0.039 all 0.744 used 52.375 perfect 0 / 8
+mix seen 0.974 hidden 0.273 all 0.799 used 54.625 perfect 0 / 8
+shuffle seen 0.953 hidden 0.383 all 0.811 used 54.875 perfect 0 / 8
+q 3 entropy 1.5 balance 0
+clear seen 1.000 hidden 0.000 all 0.667 used 21.500 perfect 0 / 8
+blackout seen 1.000 hidden 0.000 all 0.667 used 20.875 perfect 0 / 8
+gaps seen 0.944 hidden 0.167 all 0.685 used 19.875 perfect 0 / 8
+fragments seen 0.993 hidden 0.028 all 0.671 used 20.875 perfect 0 / 8
+mix seen 1.000 hidden 0.278 all 0.759 used 21.375 perfect 0 / 8
+shuffle seen 0.993 hidden 0.153 all 0.713 used 20.375 perfect 0 / 8
+q 4 entropy 1.5 balance 0
+clear seen 0.990 hidden 0.016 all 0.746 used 51.750 perfect 0 / 8
+blackout seen 0.979 hidden 0.055 all 0.748 used 50.500 perfect 0 / 8
+gaps seen 0.857 hidden 0.273 all 0.711 used 47.750 perfect 0 / 8
+fragments seen 0.966 hidden 0.070 all 0.742 used 50.875 perfect 0 / 8
+mix seen 0.940 hidden 0.195 all 0.754 used 51.625 perfect 0 / 8
+shuffle seen 0.930 hidden 0.250 all 0.760 used 51.250 perfect 0 / 8
+q 3 entropy 0 balance 0.5
+clear seen 0.993 hidden 0.111 all 0.699 used 20.875 perfect 0 / 8
+blackout seen 0.993 hidden 0.028 all 0.671 used 21.375 perfect 0 / 8
+gaps seen 0.979 hidden 0.306 all 0.755 used 22.000 perfect 0 / 8
+fragments seen 0.986 hidden 0.194 all 0.722 used 21.250 perfect 0 / 8
+mix seen 0.986 hidden 0.236 all 0.736 used 23.250 perfect 0 / 8
+shuffle seen 0.986 hidden 0.208 all 0.727 used 22.250 perfect 0 / 8
+q 4 entropy 0 balance 0.5
+clear seen 0.922 hidden 0.148 all 0.729 used 49.875 perfect 0 / 8
+blackout seen 0.930 hidden 0.109 all 0.725 used 49.875 perfect 0 / 8
+gaps seen 0.914 hidden 0.227 all 0.742 used 50.125 perfect 0 / 8
+fragments seen 0.917 hidden 0.141 all 0.723 used 50.750 perfect 0 / 8
+mix seen 0.930 hidden 0.141 all 0.732 used 50.750 perfect 0 / 8
+shuffle seen 0.932 hidden 0.211 all 0.752 used 51.750 perfect 0 / 8
+q 3 entropy 0 balance 1
+clear seen 0.993 hidden 0.028 all 0.671 used 21.625 perfect 0 / 8
+blackout seen 0.993 hidden 0.028 all 0.671 used 20.500 perfect 0 / 8
+gaps seen 1.000 hidden 0.069 all 0.690 used 21.875 perfect 0 / 8
+fragments seen 0.993 hidden 0.028 all 0.671 used 22.125 perfect 0 / 8
+mix seen 1.000 hidden 0.028 all 0.676 used 22.375 perfect 0 / 8
+shuffle seen 1.000 hidden 0.028 all 0.676 used 22.500 perfect 0 / 8
+q 4 entropy 0 balance 1
+clear seen 0.953 hidden 0.102 all 0.740 used 52.750 perfect 0 / 8
+blackout seen 0.979 hidden 0.031 all 0.742 used 54.000 perfect 0 / 8
+gaps seen 0.966 hidden 0.164 all 0.766 used 53.500 perfect 1 / 8
+fragments seen 0.971 hidden 0.086 all 0.750 used 54.875 perfect 0 / 8
+mix seen 0.977 hidden 0.094 all 0.756 used 54.750 perfect 0 / 8
+shuffle seen 0.974 hidden 0.195 all 0.779 used 55.125 perfect 0 / 8
+q 3 entropy 1 balance 0.5
+clear seen 1.000 hidden 0.000 all 0.667 used 21.000 perfect 0 / 8
+blackout seen 1.000 hidden 0.000 all 0.667 used 20.125 perfect 0 / 8
+gaps seen 1.000 hidden 0.139 all 0.713 used 22.125 perfect 0 / 8
+fragments seen 1.000 hidden 0.000 all 0.667 used 20.000 perfect 0 / 8
+mix seen 1.000 hidden 0.000 all 0.667 used 22.250 perfect 0 / 8
+shuffle seen 1.000 hidden 0.000 all 0.667 used 22.500 perfect 0 / 8
+q 4 entropy 1 balance 0.5
+clear seen 1.000 hidden 0.000 all 0.750 used 51.375 perfect 0 / 8
+blackout seen 0.997 hidden 0.000 all 0.748 used 52.000 perfect 0 / 8
+gaps seen 0.992 hidden 0.047 all 0.756 used 55.875 perfect 0 / 8
+fragments seen 1.000 hidden 0.000 all 0.750 used 53.875 perfect 0 / 8
+mix seen 1.000 hidden 0.023 all 0.756 used 55.500 perfect 0 / 8
+shuffle seen 0.997 hidden 0.016 all 0.752 used 57.125 perfect 0 / 8

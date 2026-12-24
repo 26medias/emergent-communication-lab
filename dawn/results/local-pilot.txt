@@ -1,0 +1,98 @@
+context penalty 0 q 3
+clear seen 0.778 hidden 0.111 all 0.556 used 20.000 perfect 0 / 8
+blackout seen 0.785 hidden 0.056 all 0.542 used 19.625 perfect 0 / 8
+gaps seen 0.861 hidden 0.125 all 0.616 used 20.500 perfect 0 / 8
+fragments seen 0.882 hidden 0.042 all 0.602 used 18.875 perfect 0 / 8
+mix seen 0.840 hidden 0.097 all 0.593 used 19.250 perfect 0 / 8
+shuffle seen 0.882 hidden 0.056 all 0.606 used 19.875 perfect 0 / 8
+context penalty 0 q 4
+clear seen 0.760 hidden 0.086 all 0.592 used 47.875 perfect 0 / 8
+blackout seen 0.721 hidden 0.016 all 0.545 used 46.500 perfect 0 / 8
+gaps seen 0.779 hidden 0.227 all 0.641 used 49.875 perfect 0 / 8
+fragments seen 0.703 hidden 0.008 all 0.529 used 41.125 perfect 0 / 8
+mix seen 0.794 hidden 0.117 all 0.625 used 48.125 perfect 0 / 8
+shuffle seen 0.807 hidden 0.086 all 0.627 used 47.625 perfect 0 / 8
+context penalty 0.05 q 3
+clear seen 0.785 hidden 0.111 all 0.560 used 19.625 perfect 0 / 8
+blackout seen 0.812 hidden 0.042 all 0.556 used 18.625 perfect 0 / 8
+gaps seen 0.875 hidden 0.139 all 0.630 used 20.125 perfect 0 / 8
+fragments seen 0.896 hidden 0.056 all 0.616 used 19.375 perfect 0 / 8
+mix seen 0.819 hidden 0.056 all 0.565 used 19.625 perfect 0 / 8
+shuffle seen 0.917 hidden 0.042 all 0.625 used 20.375 perfect 0 / 8
+context penalty 0.05 q 4
+clear seen 0.773 hidden 0.109 all 0.607 used 50.375 perfect 0 / 8
+blackout seen 0.745 hidden 0.016 all 0.562 used 48.375 perfect 0 / 8
+gaps seen 0.826 hidden 0.195 all 0.668 used 50.750 perfect 0 / 8
+fragments seen 0.714 hidden 0.000 all 0.535 used 44.000 perfect 0 / 8
+mix seen 0.831 hidden 0.141 all 0.658 used 51.250 perfect 0 / 8
+shuffle seen 0.805 hidden 0.078 all 0.623 used 47.750 perfect 0 / 8
+context penalty 0.2 q 3
+clear seen 0.750 hidden 0.083 all 0.528 used 19.125 perfect 0 / 8
+blackout seen 0.868 hidden 0.042 all 0.593 used 19.750 perfect 0 / 8
+gaps seen 0.889 hidden 0.042 all 0.606 used 20.125 perfect 0 / 8
+fragments seen 0.882 hidden 0.042 all 0.602 used 19.250 perfect 0 / 8
+mix seen 0.903 hidden 0.042 all 0.616 used 19.750 perfect 0 / 8
+shuffle seen 0.868 hidden 0.042 all 0.593 used 19.500 perfect 0 / 8
+context penalty 0.2 q 4
+clear seen 0.766 hidden 0.156 all 0.613 used 50.375 perfect 0 / 8
+blackout seen 0.727 hidden 0.000 all 0.545 used 49.375 perfect 0 / 8
+gaps seen 0.836 hidden 0.148 all 0.664 used 50.250 perfect 0 / 8
+fragments seen 0.742 hidden 0.094 all 0.580 used 49.250 perfect 0 / 8
+mix seen 0.789 hidden 0.195 all 0.641 used 48.500 perfect 1 / 8
+shuffle seen 0.768 hidden 0.156 all 0.615 used 48.875 perfect 1 / 8
+context penalty 1 q 3
+clear seen 0.792 hidden 0.125 all 0.569 used 20.375 perfect 0 / 8
+blackout seen 0.847 hidden 0.083 all 0.593 used 20.500 perfect 0 / 8
+gaps seen 0.896 hidden 0.194 all 0.662 used 22.500 perfect 0 / 8
+fragments seen 0.840 hidden 0.083 all 0.588 used 18.250 perfect 0 / 8
+mix seen 0.840 hidden 0.083 all 0.588 used 18.125 perfect 0 / 8
+shuffle seen 0.806 hidden 0.139 all 0.583 used 18.750 perfect 0 / 8
+context penalty 1 q 4
+clear seen 0.854 hidden 0.188 all 0.688 used 53.000 perfect 1 / 8
+blackout seen 0.745 hidden 0.070 all 0.576 used 48.125 perfect 0 / 8
+gaps seen 0.799 hidden 0.227 all 0.656 used 51.125 perfect 1 / 8
+fragments seen 0.773 hidden 0.125 all 0.611 used 49.125 perfect 1 / 8
+mix seen 0.742 hidden 0.219 all 0.611 used 49.875 perfect 1 / 8
+shuffle seen 0.734 hidden 0.250 all 0.613 used 49.625 perfect 2 / 8
+context penalty 5 q 3
+clear seen 0.590 hidden 0.083 all 0.421 used 16.500 perfect 0 / 8
+blackout seen 0.632 hidden 0.125 all 0.463 used 18.125 perfect 1 / 8
+gaps seen 0.556 hidden 0.139 all 0.417 used 16.750 perfect 1 / 8
+fragments seen 0.556 hidden 0.125 all 0.412 used 16.625 perfect 1 / 8
+mix seen 0.549 hidden 0.000 all 0.366 used 15.125 perfect 0 / 8
+shuffle seen 0.576 hidden 0.111 all 0.421 used 16.625 perfect 0 / 8
+context penalty 5 q 4
+clear seen 0.896 hidden 0.219 all 0.727 used 57.625 perfect 0 / 8
+blackout seen 0.469 hidden 0.000 all 0.352 used 35.875 perfect 0 / 8
+gaps seen 0.602 hidden 0.148 all 0.488 used 45.125 perfect 0 / 8
+fragments seen 0.349 hidden 0.000 all 0.262 used 26.875 perfect 0 / 8
+mix seen 0.435 hidden 0.023 all 0.332 used 36.875 perfect 0 / 8
+shuffle seen 0.437 hidden 0.031 all 0.336 used 34.000 perfect 0 / 8
+context penalty -0.05 q 3
+clear seen 0.764 hidden 0.069 all 0.532 used 19.500 perfect 0 / 8
+blackout seen 0.896 hidden 0.042 all 0.611 used 20.500 perfect 0 / 8
+gaps seen 0.903 hidden 0.167 all 0.657 used 21.375 perfect 0 / 8
+fragments seen 0.861 hidden 0.000 all 0.574 used 17.625 perfect 0 / 8
+mix seen 0.847 hidden 0.125 all 0.606 used 21.000 perfect 0 / 8
+shuffle seen 0.875 hidden 0.069 all 0.606 used 20.625 perfect 0 / 8
+context penalty -0.05 q 4
+clear seen 0.747 hidden 0.031 all 0.568 used 48.000 perfect 0 / 8
+blackout seen 0.768 hidden 0.000 all 0.576 used 49.875 perfect 0 / 8
+gaps seen 0.781 hidden 0.133 all 0.619 used 46.250 perfect 0 / 8
+fragments seen 0.760 hidden 0.000 all 0.570 used 44.125 perfect 0 / 8
+mix seen 0.755 hidden 0.000 all 0.566 used 44.000 perfect 0 / 8
+shuffle seen 0.766 hidden 0.062 all 0.590 used 45.125 perfect 0 / 8
+context penalty -0.2 q 3
+clear seen 0.924 hidden 0.042 all 0.630 used 19.375 perfect 0 / 8
+blackout seen 0.951 hidden 0.125 all 0.676 used 20.875 perfect 0 / 8
+gaps seen 0.972 hidden 0.278 all 0.741 used 21.000 perfect 0 / 8
+fragments seen 0.958 hidden 0.236 all 0.718 used 20.625 perfect 0 / 8
+mix seen 0.958 hidden 0.250 all 0.722 used 20.625 perfect 0 / 8
+shuffle seen 0.986 hidden 0.250 all 0.741 used 21.875 perfect 0 / 8
+context penalty -0.2 q 4
+clear seen 0.719 hidden 0.000 all 0.539 used 49.500 perfect 0 / 8
+blackout seen 0.740 hidden 0.000 all 0.555 used 49.625 perfect 0 / 8
+gaps seen 0.818 hidden 0.016 all 0.617 used 48.125 perfect 0 / 8
+fragments seen 0.779 hidden 0.000 all 0.584 used 48.125 perfect 0 / 8
+mix seen 0.823 hidden 0.000 all 0.617 used 48.375 perfect 0 / 8
+shuffle seen 0.846 hidden 0.000 all 0.635 used 49.125 perfect 0 / 8

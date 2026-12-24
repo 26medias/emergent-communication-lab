@@ -1,0 +1,56 @@
+context penalty 0.2 q 3
+clear seen 0.910 hidden 0.125 all 0.648 used 22.750 perfect 0 / 8
+blackout seen 0.979 hidden 0.042 all 0.667 used 24.375 perfect 0 / 8
+gaps seen 0.944 hidden 0.278 all 0.722 used 24.000 perfect 0 / 8
+fragments seen 0.931 hidden 0.042 all 0.634 used 22.625 perfect 0 / 8
+mix seen 0.958 hidden 0.111 all 0.676 used 24.375 perfect 0 / 8
+shuffle seen 0.958 hidden 0.069 all 0.662 used 23.750 perfect 0 / 8
+context penalty 0.2 q 4
+clear seen 0.872 hidden 0.219 all 0.709 used 53.125 perfect 1 / 8
+blackout seen 0.812 hidden 0.000 all 0.609 used 52.125 perfect 0 / 8
+gaps seen 0.901 hidden 0.297 all 0.750 used 51.250 perfect 2 / 8
+fragments seen 0.922 hidden 0.125 all 0.723 used 54.125 perfect 0 / 8
+mix seen 0.966 hidden 0.258 all 0.789 used 55.250 perfect 1 / 8
+shuffle seen 0.943 hidden 0.141 all 0.742 used 52.250 perfect 1 / 8
+context penalty 1 q 3
+clear seen 1.000 hidden 0.792 all 0.931 used 27.000 perfect 5 / 8
+blackout seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+gaps seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+fragments seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+mix seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+shuffle seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+context penalty 1 q 4
+clear seen 0.938 hidden 0.688 all 0.875 used 60.875 perfect 4 / 8
+blackout seen 0.891 hidden 0.562 all 0.809 used 58.250 perfect 3 / 8
+gaps seen 0.958 hidden 0.844 all 0.930 used 61.875 perfect 5 / 8
+fragments seen 0.958 hidden 0.648 all 0.881 used 61.875 perfect 5 / 8
+mix seen 0.958 hidden 0.773 all 0.912 used 62.250 perfect 5 / 8
+shuffle seen 0.958 hidden 0.789 all 0.916 used 61.500 perfect 5 / 8
+context penalty 5 q 3
+clear seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+blackout seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+gaps seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+fragments seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+mix seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+shuffle seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+context penalty 5 q 4
+clear seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+blackout seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+gaps seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+fragments seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+mix seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+shuffle seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+context penalty 20 q 3
+clear seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+blackout seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+gaps seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+fragments seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+mix seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+shuffle seen 1.000 hidden 1.000 all 1.000 used 27.000 perfect 8 / 8
+context penalty 20 q 4
+clear seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+blackout seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+gaps seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+fragments seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+mix seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8
+shuffle seen 1.000 hidden 1.000 all 1.000 used 64.000 perfect 8 / 8

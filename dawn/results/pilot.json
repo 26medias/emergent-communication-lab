@@ -1,0 +1,9 @@
+{
+  "device": "CPU",
+  "torch": "2.8.0+cu128",
+  "numpy": "1.26.4",
+  "steps": 600,
+  "width": 32,
+  "lr": 0.025,
+  "seconds": 5.555
+}
