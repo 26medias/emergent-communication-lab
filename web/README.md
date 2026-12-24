@@ -11,6 +11,8 @@ Open [the game](http://127.0.0.1:8080/) and [the neural experiment](http://127.0
 
 The output contains only the two pages, a 404 page, an SVG icon and two preview images. Serve the contents of `dist/` at the root of a static host configured with `index.html` and `404.html`. If you host a fork, change the canonical site and repository URLs in `web/build.py`. Use short cache lifetimes for these unversioned filenames.
 
-The site has no backend for collecting responses. Normal page requests reach the hosting provider. The blind test keeps its responses in memory and supports a local file export. Leaving the game page may clear an unfinished blind test.
+The site has no backend for collecting responses. The blind test keeps its responses in memory and supports a local file export. Leaving the game page may clear an unfinished blind test.
 
-To check a running preview with Node.js, Playwright and Chromium, use `node tests/site.cjs http://127.0.0.1:8080/` from the project root. Omitting the URL checks the published site and its custom 404 page instead.
+The public site serves files from Google Cloud Storage through Cloudflare. Cloudflare can add its Web Analytics script to the hosted pages. The [standalone files](../README.md) run offline without making network requests.
+
+To check a running preview with Node.js, Playwright and Chromium, use `node tests/site.cjs http://127.0.0.1:8080/` from the project root. Omitting the URL checks the published site and its custom 404 page instead. The test compares all six responses with the local build and reports any Cloudflare analytics tag separately. Pass a second argument after the URL to save screenshots in that directory.

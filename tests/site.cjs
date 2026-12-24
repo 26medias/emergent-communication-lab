@@ -7,6 +7,22 @@ const {Resolver} = require('node:dns').promises
 const base = new URL(process.argv[2] || 'https://signal-reef.leap-forward.ca/')
 const out = process.argv[3]
 
+// On this domain Cloudflare can insert a single Web Analytics script just
+// before </body>. Keep the comparison byte-exact on both sides of that tag.
+function verifyFile(name,body){
+  const expected=fs.readFileSync(path.resolve(__dirname,'../dist',name))
+  if(body.equals(expected))return 'exact'
+  const end=expected.lastIndexOf('</body>')
+  assert(name.endsWith('.html') && end>=0 && body.length>expected.length,'Unexpected object '+name)
+  const offset=body.length-expected.length
+  assert(body.subarray(0,end).equals(expected.subarray(0,end)) &&
+         body.subarray(end+offset).equals(expected.subarray(end)),'Changed content in '+name)
+  const extra=body.subarray(end,end+offset).toString('utf8')
+  const beacon=/^<script type="module" src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js\/v[a-z0-9]+" integrity="sha512-[a-zA-Z0-9+/=]+" data-cf-beacon='(\{[^'<>\n]+\})' crossorigin="anonymous"><\/script>\n$/.exec(extra)
+  assert(beacon && typeof JSON.parse(beacon[1]).version==='string','Unexpected insertion in '+name)
+  return 'exact + Cloudflare Web Analytics'
+}
+
 async function main(){
   const args=[]
   if(process.env.CHECK_PUBLIC_DNS){
@@ -23,16 +39,14 @@ async function main(){
     p.on('pageerror',e=>errors.push(String(e)))
     p.setDefaultTimeout(12000)
     if(out)fs.mkdirSync(out,{recursive:true})
-    for(const name of ['first-light.png','reef.png','reef.svg','first-light.html','index.html']){
+    for(const name of ['first-light.png','reef.png','reef.svg','404.html','first-light.html','index.html']){
       const resp=await p.goto(new URL(name==='index.html'?'':name,base).href)
       assert.equal(resp.status(),200)
       const body=await resp.body()
-      const expected=fs.readFileSync(path.resolve(__dirname,'../dist',name))
-      console.log(name,resp.status(),resp.headers()['content-type'],body.length,'bytes',body.equals(expected)?'exact':'modified in transit')
-      if(!body.equals(expected))assert.fail('Unexpected object '+name)
+      console.log(name,resp.status(),resp.headers()['content-type'],body.length,'bytes',verifyFile(name,body))
     }
     assert.equal(await p.locator('.choice').count(),3)
-    await p.keyboard.press('3')
+    await p.keyboard.press('2')
     assert.equal(await p.locator('.right').count(),1)
     await p.click('[data-action=next]')
     await p.click('#labButton')
